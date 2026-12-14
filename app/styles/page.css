@@ -294,6 +294,76 @@
 }
 
 
+.experience-timeline {
+    --timeline-line: 2px;
+    --timeline-gutter: 48px;
+    position: relative;
+    list-style: none;
+    width: 100%;
+    max-width: 640px;
+    display: flex;
+    flex-direction: column;
+    gap: 48px;
+    padding-left: var(--timeline-gutter);
+}
+
+/* the vertical line */
+.experience-timeline::before {
+    content: "";
+    position: absolute;
+    left: 7px;
+    top: 8px;
+    bottom: 8px;
+    width: var(--timeline-line);
+    background: var(--secondary-color);
+}
+
+.timeline-item {
+    position: relative;
+}
+
+.timeline-marker {
+    position: absolute;
+    left: calc(var(--timeline-gutter) * -1);
+    top: 8px;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background: var(--base-color);
+    border: 3px solid var(--paragraph-color);
+}
+
+.timeline-item-current .timeline-marker {
+    background: var(--text-color1);
+    border-color: var(--text-color1);
+    box-shadow: 0 0 0 6px var(--secondary-color);
+}
+
+.timeline-card {
+    background-color: var(--tertiary-color);
+    border-radius: 16px;
+    padding: 24px 32px;
+}
+
+.timeline-dates {
+    font-size: 14px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--paragraph-color);
+    margin-bottom: 8px;
+}
+
+.timeline-company {
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
+.timeline-role {
+    font-size: 18px;
+    color: var(--paragraph-color);
+}
+
 .experience-container {
     display: grid;
     grid-template-columns: repeat(2, 1fr);

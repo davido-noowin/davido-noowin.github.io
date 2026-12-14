@@ -17,6 +17,7 @@ import car from "./assets/car.jpeg";
 import "./styles/page.css";
 import Link from "next/link";
 import ResumeButton from "./components/ResumeButton";
+import ExperienceCard from "./components/ExperienceCard";
 
 export default function Home() {
   return (
@@ -136,12 +137,19 @@ export default function Home() {
         <div className="hobby-container">
           <div className="experience-header">
             <h1 className="hobby-title">Experience</h1>
-            <div className="education-card">
-              <h3 className="education-degree">Tricia</h3>
-              <p className="education-subheader">Software Engineer Intern</p>
-              <br />
-              <p className="education-subheader">April 2025 - July 2025</p>
-            </div>
+            <ol className="experience-timeline">
+              <ExperienceCard
+                company="Arka"
+                role="Software Engineer Intern"
+                dates="October 2026 - Current"
+                current
+              />
+              <ExperienceCard
+                company="Tricia"
+                role="Software Engineer Intern"
+                dates="April 2025 - July 2025"
+              />
+            </ol>
           </div>
         </div>
 
