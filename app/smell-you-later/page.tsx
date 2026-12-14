@@ -1,3 +1,5 @@
+import "../styles/page.css";
+import "../styles/damp.css";
 import Image from "next/image";
 import smellyoulater from "../assets/smellyoulater.png";
 

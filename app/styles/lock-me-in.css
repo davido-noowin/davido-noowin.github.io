@@ -68,3 +68,40 @@
 .lock-screenshot {
     border-radius: 16px;
 }
+
+@media (max-width: 900px) {
+    .lock-container {
+        padding: 48px 24px;
+    }
+
+    .lock-details-container {
+        flex-direction: column;
+        gap: 40px;
+        margin-bottom: 64px;
+    }
+
+    .lock-details-subheader {
+        width: 100%;
+    }
+
+    .lock-btn-group {
+        flex-wrap: wrap;
+        gap: 16px;
+    }
+
+    .demo-canvas {
+        width: 100%;
+        margin-top: 32px;
+    }
+
+    .lock-screenshots-container {
+        grid-template-columns: 1fr;
+        margin-top: 32px;
+        margin-bottom: 64px;
+    }
+
+    .lock-screenshot {
+        max-width: 100%;
+        height: auto;
+    }
+}

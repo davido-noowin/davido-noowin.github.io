@@ -1,3 +1,4 @@
+import "../styles/page.css";
 import "../styles/damp.css";
 import Image from "next/image";
 import damp from "../assets/damp.png";

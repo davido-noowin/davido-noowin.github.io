@@ -17,7 +17,7 @@ export default function Contact() {
         <div className="contact">
           <h3>GitHub</h3>
           <p>
-            <Link className="contact-link" href="https://github.com/davido-noowin/">
+            <Link className="contact-link" href="https://github.com/davido-noowin/" target="_blank" rel="noopener noreferrer">
               davido-noowin
             </Link>
           </p>
@@ -25,7 +25,7 @@ export default function Contact() {
         <div className="contact">
           <h3>LinkedIn</h3>
           <p>
-            <Link className="contact-link" href="https://www.linkedin.com/in/david-nguyen-b96577244/">
+            <Link className="contact-link" href="https://www.linkedin.com/in/davido-noowin/ " target="_blank" rel="noopener noreferrer">
               David Nguyen
             </Link>
           </p>

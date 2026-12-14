@@ -43,3 +43,30 @@
     text-decoration: underline;
     text-underline-offset: 10px;
 }
+
+@media (max-width: 900px) {
+    .contact-container {
+        padding: 48px 24px;
+        margin-bottom: 64px;
+        gap: 48px;
+    }
+
+    .contact-info {
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .contact {
+        width: 100%;
+        height: auto;
+        padding-bottom: 32px;
+    }
+
+    .contact > p {
+        padding-right: 32px;
+    }
+
+    .contact-link {
+        overflow-wrap: anywhere;
+    }
+}

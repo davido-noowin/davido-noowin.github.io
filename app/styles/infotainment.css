@@ -19,3 +19,21 @@
     border-radius: 16px;
     background-color: var(--text-color1);
 }
+
+@media (max-width: 900px) {
+    .infotainment-container {
+        flex-direction: column;
+        gap: 40px;
+        padding: 48px 24px;
+    }
+
+    .infotainment-left {
+        width: 100%;
+    }
+
+    .infotainment-right {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 1 / 1;
+    }
+}
